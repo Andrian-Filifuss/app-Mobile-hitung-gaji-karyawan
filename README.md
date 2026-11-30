@@ -6,3 +6,6 @@
 
 #dasboard 1
 
+
+![DASHBOARD 1](exampleview_Menu/1)
+
